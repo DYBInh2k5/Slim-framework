@@ -1,0 +1,7 @@
+/vendor/
+/var/*.sqlite
+/var/*.sqlite-journal
+.env
+.phpunit.result.cache
+.idea/
+.vscode/

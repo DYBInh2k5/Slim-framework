@@ -1,0 +1,1 @@
+{"version":2,"defects":[],"times":{"Tests\\SqliteTaskRepositoryTest::testCreateAndFindById":0.002,"Tests\\SqliteTaskRepositoryTest::testFindAllReturnsTasks":0,"Tests\\SqliteTaskRepositoryTest::testUpdateChangesFields":0,"Tests\\SqliteTaskRepositoryTest::testUpdateMissingReturnsNull":0,"Tests\\SqliteTaskRepositoryTest::testDelete":0}}
