@@ -3,5 +3,6 @@
 /var/*.sqlite-journal
 .env
 .phpunit.result.cache
+.phpunit.cache/
 .idea/
 .vscode/
